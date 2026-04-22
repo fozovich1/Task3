@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Домашнє завдання</title>
+</head>
+<body>
+
+<h1>Результати</h1>
+
+<script>
+
+// ======================
+// Завдання 1
+// Випадкове число від min до max
+// ======================
+
+function random(min, max) {
+    return Math.random() * (max - min) + min;
+}
+
+document.write("<h2>Завдання 1</h2>");
+document.write("Випадкове число: " + random(1, 10) + "<br>");
+
+
+// ======================
+// Завдання 2
+// Перевірка простого числа
+// ======================
+
+function isPrime(n) {
+    if (n <= 1) return false;
+
+    for (let i = 2; i <= Math.sqrt(n); i++) {
+        if (n % i === 0) return false;
+    }
+
+    return true;
+}
+
+document.write("<h2>Завдання 2</h2>");
+document.write("7 → " + isPrime(7) + "<br>");
+document.write("10 → " + isPrime(10) + "<br>");
+
+
+// ======================
+// Завдання 3
+// Сума від 1 до n (з урахуванням від’ємного n)
+// ======================
+
+function sumTo(n) {
+    let sum = 0;
+
+    if (n > 0) {
+        for (let i = 1; i <= n; i++) {
+            sum += i;
+        }
+    } else {
+        for (let i = 1; i >= n; i--) {
+            sum += i;
+        }
+    }
+
+    return sum;
+}
+
+document.write("<h2>Завдання 3</h2>");
+document.write("Сума до 5: " + sumTo(5) + "<br>");
+document.write("Сума до -3: " + sumTo(-3) + "<br>");
+
+</script>
+
+</body>
+</html>
